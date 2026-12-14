@@ -172,7 +172,7 @@ The system runs against live vendor data on licence tiers that permit internal u
 
 ## Demo
 
-Two-minute walkthrough: DEMO_VIDEO_LINK (placeholder). The storyboard is in [docs/demo-storyboard.md](docs/demo-storyboard.md).
+A live walkthrough of the running system is available on request; the storyboard it follows is in [docs/demo-storyboard.md](docs/demo-storyboard.md).
 
 ## Stack
 
